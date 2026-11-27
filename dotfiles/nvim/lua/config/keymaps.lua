@@ -12,4 +12,12 @@ wk.add({
   { "<C-Left>", "<C-O>B" },
   { "<S-Right>", "<C-O>e<Right>" },
   { "<C-Right>", "<C-O>E<Right>" },
+  { "<C-e>", "<End>" },
+  { "<C-a>", "<Home>" },
+})
+
+wk.add({
+  mode = "n",
+  { "<C-e>", "<End>" },
+  { "<C-a>", "<Home>" },
 })
