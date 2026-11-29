@@ -24,3 +24,5 @@
 [include]
 	path = ~/.config/git/delta.config
 	path = ~/.config/git/local.gitconfig
+[init]
+	defaultBranch = main
