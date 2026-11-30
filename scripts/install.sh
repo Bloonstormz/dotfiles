@@ -176,3 +176,8 @@ if [[ "${#NIX_INSTALL[@]}" -gt 0 && "$SKIP_NIX" == false ]]; then
 		nix profile add --impure "${NIX_INSTALL[@]}"
 	fi
 fi
+
+SUBMODULE_DIR="$REPO_ROOT/external"
+pushd "$SUBMODULE_DIR/autojump" >/dev/null
+"./install.py"
+popd >/dev/null

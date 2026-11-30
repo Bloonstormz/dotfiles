@@ -24,7 +24,6 @@ if [[ "${#symlinks[@]}" -eq 0 ]] || [[ "${#symlinks[@]}" -eq 1 && -z "${symlinks
 	exit 1
 fi
 
-echo "$REPO_ROOT"
 for file in "${symlinks[@]}"; do
 	source_file="$(realpath -m "${file}")"
 	if [[ "$source_file" =~ ^"$REPO_ROOT"/(.*) ]]; then

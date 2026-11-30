@@ -170,3 +170,4 @@ for package in "${packages[@]}"; do
 done
 
 link "$DOTFILES_ROOT/defaults" "$CONFIG/defaults"
+link "$REPO_ROOT/external/autoenv" "$HOME/.autoenv"
