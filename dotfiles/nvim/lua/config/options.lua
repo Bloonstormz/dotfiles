@@ -28,3 +28,10 @@ else
 end
 
 opt.clipboard = {}
+
+vim.filetype.add({
+  filename = {
+    [".autoenv"] = "sh",
+    [".autoenv.leave"] = "sh",
+  },
+})
