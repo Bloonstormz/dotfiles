@@ -56,6 +56,12 @@ window-rule {
 }
 
 window-rule {
+    match app-id=r#"steam"# title="notificationtoasts_[0-9]+_desktop"
+
+    default-floating-position x=10 y=10 relative-to="top-right"
+}
+
+window-rule {
     match is-floating=true
 
     shadow {
