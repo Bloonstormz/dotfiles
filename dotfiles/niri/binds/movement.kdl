@@ -1,0 +1,100 @@
+binds {
+	// Window and column movement.
+	//
+	// Alt = Monitor movement
+	// Shift = Workspace
+	// None = Window
+	//
+	// Ctrl = Move
+	// None = Focus
+	Mod+I hotkey-overlay-title="Focus previously focused window" { focus-window-previous; }
+
+	Mod+Left  hotkey-overlay-title="Focus column left" { focus-column-left; }
+	Mod+Down  hotkey-overlay-title="Focus column down" { focus-window-down; }
+	Mod+Up    hotkey-overlay-title="Focus column up" { focus-window-up; }
+	Mod+Right hotkey-overlay-title="Focus column right" { focus-column-right; }
+
+	Mod+Ctrl+Left  hotkey-overlay-title="Move column left" { move-column-left; }
+	Mod+Ctrl+Down  hotkey-overlay-title="Move column down" { move-window-down; }
+	Mod+Ctrl+Up    hotkey-overlay-title="Move column up" { move-window-up; }
+	Mod+Ctrl+Right hotkey-overlay-title="Move column right" { move-column-right; }
+
+	Mod+G              hotkey-overlay-title="Focus first column" { focus-column-first; }
+	Mod+Shift+G        hotkey-overlay-title="Focus last column" { focus-column-last; }
+	Mod+Ctrl+G         hotkey-overlay-title="Move column to first" { move-column-to-first; }
+	Mod+Ctrl+Shift+G   hotkey-overlay-title="Move column to last" { move-column-to-last; }
+	Mod+Home           hotkey-overlay-title="Focus first column" { focus-column-first; }
+	Mod+End            hotkey-overlay-title="Focus last column" { focus-column-last; }
+	Mod+Ctrl+Home      hotkey-overlay-title="Move column to first" { move-column-to-first; }
+	Mod+Ctrl+End       hotkey-overlay-title="Move column to last" { move-column-to-last; }
+
+	Mod+WheelScrollDown       hotkey-overlay-title="Focus column right" { focus-column-right; }
+	Mod+WheelScrollUp         hotkey-overlay-title="Focus column left" { focus-column-left; }
+	Mod+Ctrl+WheelScrollDown  hotkey-overlay-title="Move column right" { move-column-right; }
+	Mod+Ctrl+WheelScrollUp    hotkey-overlay-title="Move column left" { move-column-left; }
+	Mod+WheelScrollRight      hotkey-overlay-title="Focus column right" { focus-column-right; }
+	Mod+WheelScrollLeft       hotkey-overlay-title="Focus column left" { focus-column-left; }
+	Mod+Ctrl+WheelScrollRight hotkey-overlay-title="Move column right" { move-column-right; }
+	Mod+Ctrl+WheelScrollLeft  hotkey-overlay-title="Move column left" { move-column-left; }
+
+	// Multiple monitor window and column movement.
+	Mod+Alt+Left                hotkey-overlay-title="Focus left monitor" { focus-monitor-left; }
+	Mod+Alt+Right               hotkey-overlay-title="Focus right monitor" { focus-monitor-right; }
+	Mod+MouseBack               hotkey-overlay-title="Focus left monitor" { focus-monitor-left; }
+	Mod+MouseForward            hotkey-overlay-title="Focus right monitor" { focus-monitor-right; }
+	Mod+Ctrl+Alt+MouseBack      hotkey-overlay-title="Move column to left monitor" { move-column-to-monitor-left; }
+	Mod+Ctrl+Alt+MouseForward   hotkey-overlay-title="Move column to right monitor" { move-column-to-monitor-right; }
+
+	Mod+Ctrl+Alt+Left  hotkey-overlay-title="Move column to left monitor" { move-column-to-monitor-left; }
+	Mod+Ctrl+Alt+Down  hotkey-overlay-title="Move column to lower monitor" { move-column-to-monitor-down; }
+	Mod+Ctrl+Alt+Up    hotkey-overlay-title="Move column to upper monitor" { move-column-to-monitor-up; }
+	Mod+Ctrl+Alt+Right hotkey-overlay-title="Move column to right monitor" { move-column-to-monitor-right; }
+
+	// Workspaces.
+	Mod+Shift+Up                                   hotkey-overlay-title="Focus previous workspace" { focus-workspace-up; }
+	Mod+Shift+Down                                 hotkey-overlay-title="Focus next workspace" { focus-workspace-down; }
+	Mod+Shift+WheelScrollDown      cooldown-ms=150 hotkey-overlay-title="Focus next workspace" { focus-workspace-down; }
+	Mod+Shift+WheelScrollUp        cooldown-ms=150 hotkey-overlay-title="Focus previous workspace" { focus-workspace-up; }
+	Mod+Page_Down                                  hotkey-overlay-title="Focus next workspace" { focus-workspace-down; }
+	Mod+Page_Up                                    hotkey-overlay-title="Focus previous workspace" { focus-workspace-up; }
+
+	Mod+Ctrl+Shift+Up                              hotkey-overlay-title="Move column to previous workspace" { move-column-to-workspace-up; }
+	Mod+Ctrl+Shift+Down                            hotkey-overlay-title="Move column to next workspace" { move-column-to-workspace-down; }
+	Mod+Ctrl+Page_Down                             hotkey-overlay-title="Move column to next workspace" { move-column-to-workspace-down; }
+	Mod+Ctrl+Page_Up                               hotkey-overlay-title="Move column to previous workspace" { move-column-to-workspace-up; }
+	Mod+Ctrl+Shift+WheelScrollDown cooldown-ms=150 hotkey-overlay-title="Move column to next workspace" { move-column-to-workspace-down; }
+	Mod+Ctrl+Shift+WheelScrollUp   cooldown-ms=150 hotkey-overlay-title="Move column to previous workspace" { move-column-to-workspace-up; }
+
+	Mod+Shift+Page_Down hotkey-overlay-title="Move workspace down" { move-workspace-down; }
+	Mod+Shift+Page_Up   hotkey-overlay-title="Move workspace up" { move-workspace-up; }
+
+	Mod+1 hotkey-overlay-title="Focus workspace (1-9)" { focus-workspace 1; }
+	Mod+2 { focus-workspace 2; }
+	Mod+3 { focus-workspace 3; }
+	Mod+4 { focus-workspace 4; }
+	Mod+5 { focus-workspace 5; }
+	Mod+6 { focus-workspace 6; }
+	Mod+7 { focus-workspace 7; }
+	Mod+8 { focus-workspace 8; }
+	Mod+9 { focus-workspace 9; }
+
+	Mod+Shift+1 hotkey-overlay-title="Move window to workspace (1-9)" { move-window-to-workspace 1; }
+	Mod+Shift+2 { move-window-to-workspace 2; }
+	Mod+Shift+3 { move-window-to-workspace 3; }
+	Mod+Shift+4 { move-window-to-workspace 4; }
+	Mod+Shift+5 { move-window-to-workspace 5; }
+	Mod+Shift+6 { move-window-to-workspace 6; }
+	Mod+Shift+7 { move-window-to-workspace 7; }
+	Mod+Shift+8 { move-window-to-workspace 8; }
+	Mod+Shift+9 { move-window-to-workspace 9; }
+
+	Mod+Ctrl+1 hotkey-overlay-title="Move column to workspace (1-9)" { move-column-to-workspace 1; }
+	Mod+Ctrl+2 { move-column-to-workspace 2; }
+	Mod+Ctrl+3 { move-column-to-workspace 3; }
+	Mod+Ctrl+4 { move-column-to-workspace 4; }
+	Mod+Ctrl+5 { move-column-to-workspace 5; }
+	Mod+Ctrl+6 { move-column-to-workspace 6; }
+	Mod+Ctrl+7 { move-column-to-workspace 7; }
+	Mod+Ctrl+8 { move-column-to-workspace 8; }
+	Mod+Ctrl+9 { move-column-to-workspace 9; }
+}

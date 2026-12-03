@@ -5,6 +5,7 @@ run_link() {
 	}
 
 	link_files "$1" "$CONFIG/niri"
+	link_files "$1/binds" "$CONFIG/niri/binds"
 
 	{
 		# Save some lines by not needing a bunch of if statements. We can chain && instead if errexit is not set
