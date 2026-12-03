@@ -89,6 +89,7 @@ window-rule {
     match app-id=r#"steam"# title="notificationtoasts_[0-9]+_desktop"
 
     default-floating-position x=10 y=10 relative-to="top-right"
+    open-focused false
 }
 window-rule {
     match app-id=r#"BongoCat.x86_64"# title="BongoCat"
