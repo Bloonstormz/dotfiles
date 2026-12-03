@@ -1,4 +1,34 @@
 window-rule {
+    match is-floating=true
+
+    shadow {
+        on
+    }
+
+    focus-ring {
+        off
+    }
+
+    border {
+        on
+        width 1
+        active-color "#7fc8ff"
+        inactive-color "#505050"
+    }
+
+    default-column-width { proportion 0.5; }
+
+    background-effect {
+        xray false
+    }
+    popups {
+        background-effect {
+            xray false
+        }
+    }
+}
+
+window-rule {
     match app-id=r#"^Pinentry-gtk$"#
     match app-id=r#"^Tk$"#
     match app-id=r#"^gimp$"# title=r#"Preferences"#
@@ -60,33 +90,25 @@ window-rule {
 
     default-floating-position x=10 y=10 relative-to="top-right"
 }
-
 window-rule {
-    match is-floating=true
+    match app-id=r#"BongoCat.x86_64"# title="BongoCat"
 
-    shadow {
-        on
+    open-floating true
+    border {
+        off
     }
-
     focus-ring {
         off
     }
-
-    border {
-        on
-        width 1
-        active-color "#7fc8ff"
-        inactive-color "#505050"
+    shadow {
+        off
     }
-
-    default-column-width { proportion 0.5; }
-
     background-effect {
+        blur false
         xray false
     }
-    popups {
-        background-effect {
-            xray false
-        }
-    }
+
+    default-window-height { proportion 0.5; }
+    default-column-width { proportion 0.35; }
+    default-floating-position x=10 y=10 relative-to="bottom-right"
 }
