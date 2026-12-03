@@ -84,6 +84,8 @@ binds {
     Mod+Comma        hotkey-overlay-title="Move right window under focused column" { consume-window-into-column; }
     Mod+Period       hotkey-overlay-title="Remove bottom window from focused column" { expel-window-from-column; }
 
+    Mod+Ctrl+R       hotkey-overlay-title="Dynamic screencast window" { set-dynamic-cast-window; }
+
     // Apps such as remote-desktop clients and software KVM switches may request
     // that niri stops processing the keyboard shortcuts defined here so they
     // may, for example, forward the key presses as-is to a remote machine.
