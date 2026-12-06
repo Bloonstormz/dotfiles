@@ -10,6 +10,7 @@
     ./modules/lang.nix
     ./modules/display/sway-nc.nix
     ./modules/display/sway-osd.nix
+    ./modules/display/themes.nix
     ./modules/display/waybar.nix
     ./modules/display/temperature/gammstep.nix
     ./modules/display/temperature/hyprsunset.nix

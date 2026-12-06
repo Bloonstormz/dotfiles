@@ -94,6 +94,8 @@ include "window-rules.kdl"
 
 environment {
     EDITOR "nvim"
+    QT_QPA_PLATFORMTHEME "gtk3"
+    QT_QPA_PLATFORMTHEME_QT6 "gtk3"
 }
 
 debug {

@@ -33,7 +33,7 @@ fi
 
 if [[ ! -s "$THEMESW_SCHEMES" ]]; then
     echo "dark" >"$THEMESW_SCHEMES"
-    echo "light" >"$THEMESW_SCHEMES"
+    echo "light" >>"$THEMESW_SCHEMES"
 fi
 
 CURRENT_SCHEME=$(<"$THEMESW_CURRENT")
