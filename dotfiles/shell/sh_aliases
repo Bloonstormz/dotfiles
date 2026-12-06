@@ -50,6 +50,26 @@ man() {
     fi
 }
 
+setup_auto_venv() {
+
+    _add_to_env() {
+        local content="$1"
+        local env_file="$2"
+
+        if [[ ! -e "$env_file" ]]; then
+            echo "$content" >"$env_file"
+        elif ! grep -q -F -x "$content" "$env_file"; then
+            echo "$content" >>"$env_file"
+        fi
+    }
+    if [[ -e ".venv/bin/activate" ]]; then
+        source .venv/bin/activate
+
+        _add_to_env 'source "$AUTOENV_CUR_DIR/.venv/bin/activate"' "$AUTOENV_ENV_FILENAME"
+        _add_to_env 'deactivate' "$AUTOENV_ENV_LEAVE_FILENAME"
+    fi
+}
+
 if [ -n "$ZSH_VERSION" ]; then
     _CUR_SHELL="zsh"
 elif [ -n "$BASH_VERSION" ]; then

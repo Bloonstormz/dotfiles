@@ -37,13 +37,6 @@ COMPLETION_WAITING_DOTS="true"
 # Would you like to use another custom folder than $ZSH/custom?
 # ZSH_CUSTOM=/path/to/new-custom-folder
 
-AUTOENV_ENABLE_LEAVE="true"
-if command -v bat &>/dev/null; then
-  AUTOENV_VIEWER="bat"
-fi
-AUTOENV_ENV_FILENAME=".autoenv"
-AUTOENV_ENV_LEAVE_FILENAME=".autoenv.leave"
-
 plugins=(
   autojump
   autoenv

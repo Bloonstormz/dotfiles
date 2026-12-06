@@ -82,6 +82,13 @@ export FZF_DEFAULT_COMMAND="fd"
 export EDITOR="nvim"
 export MANPAGER="nvim +Man!"
 
+AUTOENV_ENABLE_LEAVE="true"
+if command -v bat &>/dev/null; then
+	AUTOENV_VIEWER="bat"
+fi
+AUTOENV_ENV_FILENAME=".autoenv"
+AUTOENV_ENV_LEAVE_FILENAME=".autoenv.leave"
+
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"                   # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion
