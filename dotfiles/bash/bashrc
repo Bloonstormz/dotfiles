@@ -70,4 +70,7 @@ unset GREEN BLUE NORMAL RED
 
 complete -c source
 
+[[ -e "~/.autoenv/activate.sh" ]] && source "~/.autoenv/activate.sh"
+[[ -s "~/.autojump/etc/profile.d/autojump.sh" ]] && source "~/.autojump/etc/profile.d/autojump.sh"
+
 true
