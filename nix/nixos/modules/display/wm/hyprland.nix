@@ -35,6 +35,7 @@ in
       dex
       hyprcursor
       wl-clipboard
+      wtype
       inputs.rose-pine-hyprcursor.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.snappy-switcher.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];

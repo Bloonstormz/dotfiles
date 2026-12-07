@@ -2,9 +2,7 @@
 # Take a screenshot in a number of different ways. Any of the case statement
 # options can be passed in as a value.
 
-set -o errexit
-set -o pipefail
-set -o nounset
+set -euo pipefail
 
 MODE="${1:-region}"
 

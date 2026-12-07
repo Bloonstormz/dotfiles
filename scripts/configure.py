@@ -405,6 +405,7 @@ wlclipboard = Package(
     allow_nix=False,
     binary="wl-copy",
 )
+wtype = Package("wtype", allow_nix=False)
 
 bash = Package("bash", nix_os_config="programs.bash.enable=true")
 zsh = Package("zsh", nix_os_config="programs.zsh.enable=true")
@@ -429,7 +430,7 @@ payRespects = Package(
 niri = HostPackage(
     "niri",
     package_configs=[PackageConfig("DISPLAY_THEME", ["Light", "Dark"], "Theme")],
-    sub_packages=[cliphist, wlclipboard],
+    sub_packages=[cliphist, wlclipboard, wtype],
     nix_os_config="display.wm.nix=true",
 )
 waybar_auto_hide = NixPackage("waybar_auto_hide", nix_source=NIX_REPO_ROOT)
