@@ -44,6 +44,13 @@ _add_path MANPATH "$HOME/share/man"
 _add_path MANPATH "$HOME/.nix-profile/share/man"
 _add_path MANPATH "/usr/share/man"
 
+# Trailing : to retain access to system terminfo
+if [ -z "$TERMINFO_DIRS" ]; then
+	TERMINFO_DIRS=":"
+fi
+export TERMINFO_DIRS
+_add_path TERMINFO_DIRS "$HOME/.nix-profile/share/terminfo"
+
 if [ -e /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh ]; then
 	. /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
 elif [ -e "$HOME/.nix-profile/etc/profile.d/nix.sh" ]; then
