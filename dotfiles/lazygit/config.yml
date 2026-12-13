@@ -28,8 +28,7 @@ git:
     - type: rawGit
   commit:
     signOff: true
-  log:
-    order: default
+  log: {}
 customCommands:
   - key: '<ctrl+shift+a>'
     context: 'commits'
