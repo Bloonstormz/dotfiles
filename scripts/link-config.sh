@@ -87,7 +87,22 @@ link() {
 			backup_conflict "$destination"
 			;;
 		"replace")
-			rm -f "$destination"
+			if [[ -d "$destination" ]]; then
+				printf "WARNING: Destination file is a directory, running: \`rm -rf "%s"\`. Proceed? (y/N) " "$destination" >&2
+				read -r reply || true
+				case "${reply,,}" in
+				y | yes)
+					;;
+				*)
+					echo "Aborting"
+					return 1
+					;;
+				esac
+
+				rm -rf "$destination"
+			else
+				rm -f "$destination"
+			fi
 			;;
 		"skip")
 			printf 'Skipped %s\n' "$destination"
