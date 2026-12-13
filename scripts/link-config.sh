@@ -9,6 +9,8 @@ mapfile -t packages < <(
 	find "$DOTFILES_ROOT" -mindepth 1 -maxdepth 1 -type d | sort
 )
 
+BACKUP_RUN="${REPO_ROOT}/.backups/$(date -u +%Y-%m-%dT%H:%M:%S)"
+
 DRY_RUN=false
 while [[ "$#" -gt 0 ]]; do
 	flag="$1"
@@ -23,7 +25,7 @@ done
 
 backup_conflict() {
 	local destination="$1"
-	local relative_destination="${destination#"$TARGET_HOME"/}"
+	local relative_destination="${destination#"$HOME"/}"
 	local backup="$BACKUP_RUN/$relative_destination"
 
 	if [[ -e "$backup" || -L "$backup" ]]; then
@@ -51,6 +53,7 @@ confirm_conflict() {
 		case "${reply,,}" in
 		b | backup)
 			echo "backup"
+			return
 			;;
 		r | replace)
 			echo "replace"
@@ -111,7 +114,7 @@ link() {
 		esac
 	fi
 
-	relative_source="$(realpath --relative-to="$(dirname -- "$destination")" "$source")"
+	relative_source="$(realpath -m --relative-to="$(dirname -- "$destination")" "$source")"
 	relative_wd="$(realpath --relative-to="$REPO_ROOT" "$source")"
 	if [[ "$DRY_RUN" == false ]]; then
 		mkdir -p -- "$(dirname -- "$destination")"
